@@ -1,0 +1,820 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1366</width>
+    <height>768</height>
+   </rect>
+  </property>
+  <property name="minimumSize">
+   <size>
+    <width>1366</width>
+    <height>768</height>
+   </size>
+  </property>
+  <property name="maximumSize">
+   <size>
+    <width>1366</width>
+    <height>768</height>
+   </size>
+  </property>
+  <property name="windowTitle">
+   <string>Phần mềm giám sát giao thông</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">QWidget {
+	background: #0F1419;
+}</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <property name="styleSheet">
+    <string notr="true">QWidget { background: #0F1419; }</string>
+   </property>
+   <widget class="QFrame" name="frame">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>10</y>
+      <width>201</width>
+      <height>751</height>
+     </rect>
+    </property>
+    <property name="maximumSize">
+     <size>
+      <width>16777215</width>
+      <height>16777215</height>
+     </size>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QFrame {
+    background: linear-gradient(top, #1A1F2E, #0F1419);
+    border-radius: 12px;
+    border: 1px solid #2A3F5F;
+}</string>
+    </property>
+    <property name="frameShape">
+     <enum>QFrame::StyledPanel</enum>
+    </property>
+    <property name="frameShadow">
+     <enum>QFrame::Raised</enum>
+    </property>
+    <widget class="QPushButton" name="pushButton">
+     <property name="enabled">
+      <bool>true</bool>
+     </property>
+     <property name="geometry">
+      <rect>
+       <x>0</x>
+       <y>280</y>
+       <width>201</width>
+       <height>41</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QPushButton {
+	border: none;
+	background: transparent;
+	color: #E8EAED;
+	font-size: 18px;
+	font-weight: 500;
+	padding: 5px;
+}
+QPushButton:hover {
+	background: #1E2D45;
+	border-radius: 6px;
+}</string>
+     </property>
+     <property name="text">
+      <string>Trang chủ</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="pushButton_2">
+     <property name="enabled">
+      <bool>true</bool>
+     </property>
+     <property name="geometry">
+      <rect>
+       <x>0</x>
+       <y>360</y>
+       <width>201</width>
+       <height>41</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QPushButton {
+	border: none;
+	background: transparent;
+	color: #E8EAED;
+	font-size: 18px;
+	font-weight: 500;
+	padding: 5px;
+}
+QPushButton:hover {
+	background: #1E2D45;
+	border-radius: 6px;
+}</string>
+     </property>
+     <property name="text">
+      <string>Thống kê</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="pushButton_3">
+     <property name="enabled">
+      <bool>true</bool>
+     </property>
+     <property name="geometry">
+      <rect>
+       <x>0</x>
+       <y>440</y>
+       <width>201</width>
+       <height>41</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QPushButton {
+	border: none;
+	background: transparent;
+	color: #E8EAED;
+	font-size: 18px;
+	font-weight: 500;
+	padding: 5px;
+}
+QPushButton:hover {
+	background: #1E2D45;
+	border-radius: 6px;
+}</string>
+     </property>
+     <property name="text">
+      <string>Xuất dữ liệu</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="pushButton_4">
+     <property name="enabled">
+      <bool>true</bool>
+     </property>
+     <property name="geometry">
+      <rect>
+       <x>0</x>
+       <y>530</y>
+       <width>201</width>
+       <height>41</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QPushButton {
+	border: none;
+	background: transparent;
+	color: #E8EAED;
+	font-size: 18px;
+	font-weight: 500;
+	padding: 5px;
+}
+QPushButton:hover {
+	background: #1E2D45;
+	border-radius: 6px;
+}</string>
+     </property>
+     <property name="text">
+      <string>Cấu hình</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="pushButton_5">
+     <property name="enabled">
+      <bool>true</bool>
+     </property>
+     <property name="geometry">
+      <rect>
+       <x>0</x>
+       <y>700</y>
+       <width>201</width>
+       <height>41</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QPushButton {
+	border: none;
+	background: transparent;
+	color: #E8EAED;
+	font-size: 18px;
+	font-weight: 500;
+	padding: 5px;
+}
+QPushButton:hover {
+	background: #C91C1C;
+	border-radius: 6px;
+}</string>
+     </property>
+     <property name="text">
+      <string>Đăng xuất</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="src_image">
+     <property name="geometry">
+      <rect>
+       <x>30</x>
+       <y>30</y>
+       <width>131</width>
+       <height>131</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+     <property name="pixmap">
+      <pixmap resource="uiii.qrc">:/logo/logo.png</pixmap>
+     </property>
+     <property name="scaledContents">
+      <bool>true</bool>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QStackedWidget" name="stackedWidget">
+    <property name="geometry">
+     <rect>
+      <x>230</x>
+      <y>10</y>
+      <width>1121</width>
+      <height>751</height>
+     </rect>
+    </property>
+    <widget class="QWidget" name="homePage">
+     <widget class="QFrame" name="frame_2">
+      <property name="geometry">
+       <rect>
+        <x>20</x>
+        <y>110</y>
+        <width>871</width>
+        <height>631</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QFrame {
+    background: #1A1F2E;
+    border-radius: 12px;
+    border: 1px solid #2A3F5F;
+}</string>
+      </property>
+      <property name="frameShape">
+       <enum>QFrame::StyledPanel</enum>
+      </property>
+      <property name="frameShadow">
+       <enum>QFrame::Raised</enum>
+      </property>
+      <widget class="QLabel" name="src_video">
+       <property name="geometry">
+        <rect>
+         <x>20</x>
+         <y>20</y>
+         <width>831</width>
+         <height>591</height>
+        </rect>
+       </property>
+       <property name="text">
+        <string/>
+       </property>
+       <property name="scaledContents">
+        <bool>true</bool>
+       </property>
+      </widget>
+     </widget>
+     <widget class="QFrame" name="frame_4">
+      <property name="geometry">
+       <rect>
+        <x>20</x>
+        <y>10</y>
+        <width>871</width>
+        <height>91</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QFrame {
+    background: linear-gradient(90deg, #1E2D45, #16213E);
+    border-radius: 10px;
+    border: 1px solid #2A3F5F;
+}</string>
+      </property>
+      <property name="frameShape">
+       <enum>QFrame::StyledPanel</enum>
+      </property>
+      <property name="frameShadow">
+       <enum>QFrame::Raised</enum>
+      </property>
+      <widget class="QLabel" name="totalVehiclesLabel">
+       <property name="geometry">
+        <rect>
+         <x>10</x>
+         <y>10</y>
+         <width>161</width>
+         <height>31</height>
+        </rect>
+       </property>
+       <property name="text">
+        <string>Total: 0</string>
+       </property>
+       <property name="styleSheet">
+        <string>color: #E8EAED; font-size: 16px; font-weight: bold;</string>
+       </property>
+      </widget>
+      <widget class="QLabel" name="carsLabel">
+       <property name="geometry">
+        <rect>
+         <x>180</x>
+         <y>10</y>
+         <width>121</width>
+         <height>31</height>
+        </rect>
+       </property>
+       <property name="text">
+        <string>Cars: 0</string>
+       </property>
+       <property name="styleSheet">
+        <string>color: #4ADE80; font-size: 14px; font-weight: 600;</string>
+       </property>
+      </widget>
+      <widget class="QLabel" name="trucksLabel">
+       <property name="geometry">
+        <rect>
+         <x>310</x>
+         <y>10</y>
+         <width>121</width>
+         <height>31</height>
+        </rect>
+       </property>
+       <property name="text">
+        <string>Trucks: 0</string>
+       </property>
+       <property name="styleSheet">
+        <string>color: #FB923C; font-size: 14px; font-weight: 600;</string>
+       </property>
+      </widget>
+      <widget class="QLabel" name="motorcycleLabel">
+       <property name="geometry">
+        <rect>
+         <x>440</x>
+         <y>10</y>
+         <width>141</width>
+         <height>31</height>
+        </rect>
+       </property>
+       <property name="text">
+        <string>Motorcycles: 0</string>
+       </property>
+       <property name="styleSheet">
+        <string>color: #A78BFA; font-size: 14px; font-weight: 600;</string>
+       </property>
+      </widget>
+      <widget class="QLabel" name="busLabel">
+       <property name="geometry">
+        <rect>
+         <x>590</x>
+         <y>10</y>
+         <width>111</width>
+         <height>31</height>
+        </rect>
+       </property>
+       <property name="text">
+        <string>Buses: 0</string>
+       </property>
+       <property name="styleSheet">
+        <string>color: #F87171; font-size: 14px; font-weight: 600;</string>
+       </property>
+      </widget>
+      <widget class="QLabel" name="alertLabel">
+       <property name="geometry">
+        <rect>
+         <x>10</x>
+         <y>50</y>
+         <width>161</width>
+         <height>31</height>
+        </rect>
+       </property>
+       <property name="text">
+        <string>Status: Normal</string>
+       </property>
+       <property name="styleSheet">
+        <string>color: #E8EAED; font-size: 12px;</string>
+       </property>
+      </widget>
+     </widget>
+     <widget class="QFrame" name="frame_3">
+      <property name="geometry">
+       <rect>
+        <x>910</x>
+        <y>10</y>
+        <width>201</width>
+        <height>221</height>
+       </rect>
+      </property>
+      <property name="maximumSize">
+       <size>
+        <width>300</width>
+        <height>16777215</height>
+       </size>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QFrame {
+    background: #1A1F2E;
+    border-radius: 12px;
+    border: 1px solid #2A3F5F;
+}</string>
+      </property>
+      <property name="frameShape">
+       <enum>QFrame::StyledPanel</enum>
+      </property>
+      <property name="frameShadow">
+       <enum>QFrame::Raised</enum>
+      </property>
+      <widget class="QLabel" name="fpsLabel">
+       <property name="geometry">
+        <rect>
+         <x>10</x>
+         <y>10</y>
+         <width>181</width>
+         <height>31</height>
+        </rect>
+       </property>
+       <property name="text">
+        <string>FPS: 0</string>
+       </property>
+       <property name="styleSheet">
+        <string>color: #E8EAED; font-size: 14px; font-weight: 600;</string>
+       </property>
+      </widget>
+      <widget class="QPushButton" name="resetButton">
+       <property name="geometry">
+        <rect>
+         <x>10</x>
+         <y>50</y>
+         <width>181</width>
+         <height>31</height>
+        </rect>
+       </property>
+       <property name="text">
+        <string>Reset Counters</string>
+       </property>
+       <property name="styleSheet">
+        <string>QPushButton {
+    background: linear-gradient(135deg, #DC2626, #991B1B);
+    color: #F5F5F5;
+    border-radius: 6px;
+    border: none;
+    font-weight: 600;
+}
+QPushButton:hover {
+    background: linear-gradient(135deg, #EF4444, #DC2626);
+}</string>
+       </property>
+      </widget>
+      <widget class="QPushButton" name="lineAdjustButton">
+       <property name="geometry">
+        <rect>
+         <x>10</x>
+         <y>90</y>
+         <width>181</width>
+         <height>31</height>
+        </rect>
+       </property>
+       <property name="text">
+        <string>Adjust Line</string>
+       </property>
+       <property name="styleSheet">
+        <string>QPushButton {
+    background: linear-gradient(135deg, #FB923C, #EA580C);
+    color: #0F1419;
+    border-radius: 6px;
+    border: none;
+    font-weight: 600;
+}
+QPushButton:hover {
+    background: linear-gradient(135deg, #FDBA74, #FB923C);
+}</string>
+       </property>
+      </widget>
+     </widget>
+     <widget class="QFrame" name="frame_5">
+      <property name="geometry">
+       <rect>
+        <x>910</x>
+        <y>250</y>
+        <width>201</width>
+        <height>231</height>
+       </rect>
+      </property>
+      <property name="maximumSize">
+       <size>
+        <width>300</width>
+        <height>16777215</height>
+       </size>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QFrame {
+    background: #1A1F2E;
+    border-radius: 12px;
+    border: 1px solid #2A3F5F;
+}</string>
+      </property>
+      <property name="frameShape">
+       <enum>QFrame::StyledPanel</enum>
+      </property>
+      <property name="frameShadow">
+       <enum>QFrame::Raised</enum>
+      </property>
+      <widget class="QLabel" name="speedLabel">
+       <property name="geometry">
+        <rect>
+         <x>10</x>
+         <y>10</y>
+         <width>181</width>
+         <height>31</height>
+        </rect>
+       </property>
+       <property name="text">
+        <string>Avg Speed: 0 km/h</string>
+       </property>
+       <property name="styleSheet">
+        <string>color: #E8EAED; font-size: 14px; font-weight: 600;</string>
+       </property>
+      </widget>
+      <widget class="QLabel" name="directionLabel">
+       <property name="geometry">
+        <rect>
+         <x>10</x>
+         <y>50</y>
+         <width>181</width>
+         <height>31</height>
+        </rect>
+       </property>
+       <property name="text">
+        <string>Directions: L0 R0 U0 D0</string>
+       </property>
+       <property name="styleSheet">
+        <string>color: #E8EAED; font-size: 14px; font-weight: 600;</string>
+       </property>
+      </widget>
+      <widget class="QLabel" name="logLabel">
+       <property name="geometry">
+        <rect>
+         <x>10</x>
+         <y>90</y>
+         <width>181</width>
+         <height>31</height>
+        </rect>
+       </property>
+       <property name="text">
+        <string>Log: Started</string>
+       </property>
+       <property name="styleSheet">
+        <string>color: #E8EAED; font-size: 12px;</string>
+       </property>
+      </widget>
+      <widget class="QPushButton" name="pauseButton">
+       <property name="geometry">
+        <rect>
+         <x>10</x>
+         <y>130</y>
+         <width>181</width>
+         <height>31</height>
+        </rect>
+       </property>
+       <property name="text">
+        <string>Pause</string>
+       </property>
+       <property name="styleSheet">
+        <string>QPushButton {
+    background: linear-gradient(135deg, #0EA5E9, #0284C7);
+    color: #F5F5F5;
+    border-radius: 6px;
+    border: none;
+    font-weight: 600;
+}
+QPushButton:hover {
+    background: linear-gradient(135deg, #38BDF8, #0EA5E9);
+}</string>
+       </property>
+      </widget>
+      <widget class="QPushButton" name="ffButton">
+       <property name="geometry">
+        <rect>
+         <x>10</x>
+         <y>170</y>
+         <width>181</width>
+         <height>31</height>
+        </rect>
+       </property>
+       <property name="text">
+        <string>Fast Forward</string>
+       </property>
+       <property name="styleSheet">
+        <string>QPushButton {
+    background: linear-gradient(135deg, #4ADE80, #22C55E);
+    color: #0F1419;
+    border-radius: 6px;
+    border: none;
+    font-weight: 600;
+}
+QPushButton:hover {
+    background: linear-gradient(135deg, #86EFAC, #4ADE80);
+}</string>
+       </property>
+      </widget>
+      <widget class="QPushButton" name="rewindButton">
+       <property name="geometry">
+        <rect>
+         <x>10</x>
+         <y>210</y>
+         <width>181</width>
+         <height>31</height>
+        </rect>
+       </property>
+       <property name="text">
+        <string>Rewind</string>
+       </property>
+       <property name="styleSheet">
+        <string>QPushButton {
+    background: linear-gradient(135deg, #FB923C, #EA580C);
+    color: #0F1419;
+    border-radius: 6px;
+    border: none;
+    font-weight: 600;
+}
+QPushButton:hover {
+    background: linear-gradient(135deg, #FDBA74, #FB923C);
+}</string>
+       </property>
+      </widget>
+     </widget>
+     <widget class="QFrame" name="frame_6">
+      <property name="geometry">
+       <rect>
+        <x>910</x>
+        <y>500</y>
+        <width>201</width>
+        <height>241</height>
+       </rect>
+      </property>
+      <property name="maximumSize">
+       <size>
+        <width>300</width>
+        <height>16777215</height>
+       </size>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QFrame {
+    background: #1A1F2E;
+    border-radius: 12px;
+    border: 1px solid #2A3F5F;
+}</string>
+      </property>
+      <property name="frameShape">
+       <enum>QFrame::StyledPanel</enum>
+      </property>
+      <property name="frameShadow">
+       <enum>QFrame::Raised</enum>
+      </property>
+      <widget class="QPushButton" name="exportButton">
+       <property name="geometry">
+        <rect>
+         <x>10</x>
+         <y>10</y>
+         <width>181</width>
+         <height>41</height>
+        </rect>
+       </property>
+       <property name="text">
+        <string>Export to Excel</string>
+       </property>
+       <property name="styleSheet">
+        <string>QPushButton {
+    background: linear-gradient(135deg, #4ADE80, #22C55E);
+    color: #0F1419;
+    border-radius: 6px;
+    border: none;
+    font-weight: 600;
+    font-size: 13px;
+}
+QPushButton:hover {
+    background: linear-gradient(135deg, #86EFAC, #4ADE80);
+}</string>
+       </property>
+      </widget>
+      <widget class="QPushButton" name="settingsButton">
+       <property name="geometry">
+        <rect>
+         <x>10</x>
+         <y>60</y>
+         <width>181</width>
+         <height>41</height>
+        </rect>
+       </property>
+       <property name="text">
+        <string>Settings</string>
+       </property>
+       <property name="styleSheet">
+        <string>QPushButton {
+    background: linear-gradient(135deg, #A78BFA, #8B5CF6);
+    color: #0F1419;
+    border-radius: 6px;
+    border: none;
+    font-weight: 600;
+    font-size: 13px;
+}
+QPushButton:hover {
+    background: linear-gradient(135deg, #D8B4FE, #A78BFA);
+}</string>
+       </property>
+      </widget>
+      <widget class="QPushButton" name="webcamButton">
+       <property name="geometry">
+        <rect>
+         <x>10</x>
+         <y>110</y>
+         <width>181</width>
+         <height>41</height>
+        </rect>
+       </property>
+       <property name="text">
+        <string>Switch to Webcam</string>
+       </property>
+       <property name="styleSheet">
+        <string>QPushButton {
+    background: linear-gradient(135deg, #4ADE80, #22C55E);
+    color: #0F1419;
+    border-radius: 6px;
+    border: none;
+    font-weight: 600;
+    font-size: 13px;
+}
+QPushButton:hover {
+    background: linear-gradient(135deg, #86EFAC, #4ADE80);
+}</string>
+       </property>
+      </widget>
+     </widget>
+    </widget>
+    <widget class="QWidget" name="statsPage">
+     <widget class="QWidget" name="fullTrafficChartView">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>10</y>
+        <width>1101</width>
+        <height>731</height>
+       </rect>
+      </property>
+     </widget>
+    </widget>
+    <widget class="QWidget" name="configPage">
+     <property name="styleSheet">
+      <string>QWidget { background: #0F1419; }</string>
+     </property>
+     <widget class="QLabel" name="confLabel">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>10</y>
+        <width>200</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>Confidence Threshold:</string>
+      </property>
+      <property name="styleSheet">
+       <string>color: #E8EAED; font-size: 14px; font-weight: 600;</string>
+      </property>
+     </widget>
+     <widget class="QDoubleSpinBox" name="confSpinBox">
+      <property name="geometry">
+       <rect>
+        <x>220</x>
+        <y>10</y>
+        <width>100</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string>QDoubleSpinBox {
+    background: #1A1F2E;
+    color: #E8EAED;
+    border: 1px solid #2A3F5F;
+    border-radius: 6px;
+    padding: 5px;
+}</string>
+      </property>
+      <property name="value">
+       <double>0.4</double>
+      </property>
+     </widget>
+    </widget>
+   </widget>
+  </widget>
+ </widget>
+ <resources>
+  <include location="uiii.qrc"/>
+ </resources>
+ <connections/>
+</ui>
